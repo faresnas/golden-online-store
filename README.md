@@ -59,7 +59,7 @@ golden-theme.css   The custom theme styles
 `JavaScript (ES5/ES6, vanilla DOM)` · `CSS3 (animations, flexbox, grid, RTL)` · `HTML` · `Google Analytics 4` · `Google Search Console` · `SEO` · `iStores e-commerce platform`
 
 ## About me
-**Fares Ali Nasser** — Information Systems student at Braude College of Engineering, Karmiel.
+**Fares Ali Naser** — Information Systems Engineering student at Braude College of Engineering, Karmiel · [GitHub profile](https://github.com/faresnas)
 
 ---
 
