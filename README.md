@@ -10,6 +10,18 @@ theme written in **vanilla JavaScript and CSS**, injected through the platform's
 
 ---
 
+## Screenshots
+
+**Homepage**
+
+![Golden store homepage](screenshots/homepage.png)
+
+**Best-selling products**
+
+![Product cards](screenshots/products.png)
+
+---
+
 ## What I built
 
 ### Custom theme & UX
@@ -53,6 +65,7 @@ theme written in **vanilla JavaScript and CSS**, injected through the platform's
 head.html          Tags injected into <head>: site verification, favicon, Google Analytics 4
 golden-theme.js    The custom theme and all store logic (vanilla JS, no dependencies)
 golden-theme.css   The custom theme styles
+screenshots/       Screenshots of the live store
 ```
 
 ## Tech
